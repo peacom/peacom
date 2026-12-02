@@ -1288,27 +1288,28 @@ export const PERMISSION_SYSTEM: Record<number, ActionDescription> = {
 //   }
 // };
 
-export const PERMISSION_LANDING_PAGE: Record<number, ActionDescription> = {
-  [PERMISSION.LANDING_PAGE.READ]: {
-    actionId: PERMISSION.LANDING_PAGE.READ,
-    name: 'Read',
-    enableType: false
-  },
-  [PERMISSION.LANDING_PAGE.CREATE]: {
-    actionId: PERMISSION.LANDING_PAGE.CREATE,
-    name: 'Create',
-    enableType: false
-  },
-  [PERMISSION.LANDING_PAGE.UPDATE]: {
-    actionId: PERMISSION.LANDING_PAGE.UPDATE,
-    name: 'Update',
-    enableType: false
-  }, [PERMISSION.LANDING_PAGE.DELETE]: {
-    actionId: PERMISSION.LANDING_PAGE.DELETE,
-    name: 'Delete',
-    enableType: false
-  },
-}
+// not use
+// export const PERMISSION_LANDING_PAGE: Record<number, ActionDescription> = {
+//   [PERMISSION.LANDING_PAGE.READ]: {
+//     actionId: PERMISSION.LANDING_PAGE.READ,
+//     name: 'Read',
+//     enableType: false
+//   },
+//   [PERMISSION.LANDING_PAGE.CREATE]: {
+//     actionId: PERMISSION.LANDING_PAGE.CREATE,
+//     name: 'Create',
+//     enableType: false
+//   },
+//   [PERMISSION.LANDING_PAGE.UPDATE]: {
+//     actionId: PERMISSION.LANDING_PAGE.UPDATE,
+//     name: 'Update',
+//     enableType: false
+//   }, [PERMISSION.LANDING_PAGE.DELETE]: {
+//     actionId: PERMISSION.LANDING_PAGE.DELETE,
+//     name: 'Delete',
+//     enableType: false
+//   },
+// }
 
 // not use
 // export const PERMISSION_INVENTORY: Record<number, ActionDescription> = {

@@ -42,7 +42,7 @@ describe('template.util.spec.ts', () => {
             redirectUrl: '',
             createdDate: new Date(),
             content: {},
-            type: URL_TYPE.LANDING_PAGE,
+            type: URL_TYPE.ORIGIN,
             click: 1
           } as Url,
           link: ''

@@ -20,7 +20,8 @@ export interface GenerateUrlInput {
   type: URL_TYPE;
   generateType: URL_GENERATE_TYPE;
   urlOrigin?: string;
-  landingPageId?: number;
+  // not use
+  // landingPageId?: number;
   context?: any;
 }
 
@@ -89,25 +90,24 @@ async function renderWhatsappButton(
       }
     }
   */
-  const { url, redirectUrlType, landingPage } = button;
-  let generateResult;
-  if (redirectUrlType === URL_TYPE.LANDING_PAGE) {
-    generateResult = await generateUrl({
-      generateType: URL_GENERATE_TYPE.REDIRECT,
-      type: redirectUrlType,
-      landingPageId: landingPage?.id,
-      redirectUrl: '',
-      context: answerKeys,
-    });
-  } else {
-    generateResult = await generateUrl({
-      generateType: URL_GENERATE_TYPE.REDIRECT,
-      type: redirectUrlType,
-      urlOrigin: button['redirectUrl'] || url,
-      redirectUrl: button['redirectUrl'] || url,
-      context: answerKeys,
-    });
-  }
+  const { url, redirectUrlType } = button;
+  // not use
+  // if (redirectUrlType === URL_TYPE.LANDING_PAGE) {
+  //   generateResult = await generateUrl({
+  //     generateType: URL_GENERATE_TYPE.REDIRECT,
+  //     type: redirectUrlType,
+  //     landingPageId: landingPage?.id,
+  //     redirectUrl: '',
+  //     context: answerKeys,
+  //   });
+  // }
+  const generateResult = await generateUrl({
+    generateType: URL_GENERATE_TYPE.REDIRECT,
+    type: redirectUrlType,
+    urlOrigin: button['redirectUrl'] || url,
+    redirectUrl: button['redirectUrl'] || url,
+    context: answerKeys,
+  });
 
   // code will be appended to end of the url
   button.data = generateResult.url.code;
@@ -221,25 +221,24 @@ async function renderAlibabaButton(
     };
   }
 
-  const { url, redirectUrlType, landingPage } = button;
-  let generateResult: GenerateUrlOutput | null = null;
-  if (redirectUrlType === URL_TYPE.LANDING_PAGE) {
-    generateResult = await generateUrl({
-      generateType: URL_GENERATE_TYPE.REDIRECT,
-      type: redirectUrlType,
-      landingPageId: landingPage.id,
-      redirectUrl: '',
-      context: answerKeys,
-    });
-  } else {
-    generateResult = await generateUrl({
-      generateType: URL_GENERATE_TYPE.REDIRECT,
-      type: redirectUrlType,
-      urlOrigin: button['redirectUrl'] || url,
-      redirectUrl: button['redirectUrl'] || url,
-      context: answerKeys,
-    });
-  }
+  const { url, redirectUrlType } = button;
+  // not use
+  // if (redirectUrlType === URL_TYPE.LANDING_PAGE) {
+  //   generateResult = await generateUrl({
+  //     generateType: URL_GENERATE_TYPE.REDIRECT,
+  //     type: redirectUrlType,
+  //     landingPageId: landingPage.id,
+  //     redirectUrl: '',
+  //     context: answerKeys,
+  //   });
+  // }
+  const generateResult: GenerateUrlOutput | null = await generateUrl({
+    generateType: URL_GENERATE_TYPE.REDIRECT,
+    type: redirectUrlType,
+    urlOrigin: button['redirectUrl'] || url,
+    redirectUrl: button['redirectUrl'] || url,
+    context: answerKeys,
+  });
   if (generateResult) {
     // code will be appended to end of the url
     button.data = generateResult?.url?.code;

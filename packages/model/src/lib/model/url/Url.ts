@@ -5,7 +5,7 @@ export enum URL_GENERATE_TYPE {
 
 export enum URL_TYPE {
   ORIGIN = 1,
-  LANDING_PAGE
+  // LANDING_PAGE = 2, not use
 }
 
 // This is using for create url, url_origin, url_landing_page
@@ -17,7 +17,8 @@ export interface Url {
   type: URL_TYPE,
   click: number,
   urlOriginUrl?: any
-  urlLandingPage?: any
+  // not use
+  // urlLandingPage?: any
 
   [key: string]: any
 }

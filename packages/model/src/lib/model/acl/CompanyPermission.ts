@@ -195,10 +195,11 @@ export const LIST_MASTER_COMPANY_PERMISSION = [
   // { permission: PERMISSION.INVENTORY.UPDATE, type: AclActionType.FULL },
   // { permission: PERMISSION.INVENTORY.DELETE, type: AclActionType.FULL },
   /* LANDING PAGE */
-  { permission: PERMISSION.LANDING_PAGE.READ, type: AclActionType.FULL },
-  { permission: PERMISSION.LANDING_PAGE.CREATE, type: AclActionType.FULL },
-  { permission: PERMISSION.LANDING_PAGE.UPDATE, type: AclActionType.FULL },
-  { permission: PERMISSION.LANDING_PAGE.DELETE, type: AclActionType.FULL },
+  // not use
+  // { permission: PERMISSION.LANDING_PAGE.READ, type: AclActionType.FULL },
+  // { permission: PERMISSION.LANDING_PAGE.CREATE, type: AclActionType.FULL },
+  // { permission: PERMISSION.LANDING_PAGE.UPDATE, type: AclActionType.FULL },
+  // { permission: PERMISSION.LANDING_PAGE.DELETE, type: AclActionType.FULL },
   /* COUPON */
   { permission: PERMISSION.COUPON.READ, type: AclActionType.FULL },
   { permission: PERMISSION.COUPON.CREATE, type: AclActionType.FULL },

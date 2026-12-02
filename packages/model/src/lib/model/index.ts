@@ -24,7 +24,6 @@ export * from './background';
 export * from './Company';
 export * from './url/Url';
 export * from './BlackList';
-export * from './landing-page';
 export * from './User';
 export * from './compliance';
 export * from './auth';

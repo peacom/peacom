@@ -322,12 +322,13 @@ export const PERMISSION = {
   MONITOR: {
     BULK: 204
   },
-  LANDING_PAGE: {
-    READ: 205,
-    CREATE: 206,
-    UPDATE: 207,
-    DELETE: 208
-  },
+  // not use
+  // LANDING_PAGE: {
+  //   READ: 205,
+  //   CREATE: 206,
+  //   UPDATE: 207,
+  //   DELETE: 208
+  // },
   // not use
   // INVENTORY: {
   //   READ: 209,
