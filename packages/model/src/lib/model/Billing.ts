@@ -110,12 +110,12 @@ export enum COMPANY_TRANSACTION_PURPOSE {
   ESCROW_API_CONVERSATION = 6,
   ESCROW_CONFIRM = 7,
   FALLBACK = 8,
-  ORDER = 9,
-  ESCROW_CONVERSATION_MESSAGE,
-  CALL_CONSENT,
+  // ORDER = 9, not use
+  ESCROW_CONVERSATION_MESSAGE = 10,
+  CALL_CONSENT = 11,
   TOP_UP_VOUCHER = 12,
-  ESCROW_GENERATE_VIDEO,
-  TRIAL_ONBOARD,
+  // ESCROW_GENERATE_VIDEO = 13, not use
+  TRIAL_ONBOARD = 14,
 }
 
 export const companyTransactionPurposeStr = (purpose: COMPANY_TRANSACTION_PURPOSE) => {
@@ -138,12 +138,14 @@ export const companyTransactionPurposeStr = (purpose: COMPANY_TRANSACTION_PURPOS
       return 'Escrow Confirm';
     case COMPANY_TRANSACTION_PURPOSE.FALLBACK:
       return 'Fallback';
-    case COMPANY_TRANSACTION_PURPOSE.ORDER:
-      return 'Order';
+    // not use
+    // case COMPANY_TRANSACTION_PURPOSE.ORDER:
+    //   return 'Order';
     case COMPANY_TRANSACTION_PURPOSE.TOP_UP_VOUCHER:
       return 'Top Up Voucher';
-    case COMPANY_TRANSACTION_PURPOSE.ESCROW_GENERATE_VIDEO:
-      return 'Escrow Generate Video'
+    // not use
+    // case COMPANY_TRANSACTION_PURPOSE.ESCROW_GENERATE_VIDEO:
+    //   return 'Escrow Generate Video'
     default:
       return `UNKNOWN ${purpose}`;
   }

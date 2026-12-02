@@ -15,13 +15,13 @@ export enum Application {
   MMS = 15,
   TELEGRAM_GATEWAY = 16,
   INSTAGRAM = 17,
-  WECOM_CUSTOMER,
-  WECOM_CUSTOMER_GROUP,
-  WECOM_INTERNAL,
-  WECHAT,
-  WECOM_COMPANY,
-  LINE,
-  EMAIL
+  // WECOM_CUSTOMER = 18, not use
+  // WECOM_CUSTOMER_GROUP = 19, not use
+  // WECOM_INTERNAL = 20, not use
+  // WECHAT = 21, not use
+  // WECOM_COMPANY = 22, not use
+  LINE = 23,
+  EMAIL = 24
 }
 
 export const applicationStr = (id?: number) => {
@@ -58,16 +58,17 @@ export const applicationStr = (id?: number) => {
       return 'TELEGRAM GATEWAY';
     case Application.INSTAGRAM:
       return 'INSTAGRAM';
-    case Application.WECOM_CUSTOMER:
-      return 'WECOM CUSTOMER';
-    case Application.WECOM_CUSTOMER_GROUP:
-      return 'WECOM CUSTOMER GROUP'
-    case Application.WECOM_INTERNAL:
-      return 'WECOM INTERNAL'
-    case Application.WECHAT:
-      return 'WECHAT';
-    case Application.WECOM_COMPANY:
-      return 'WECOM COMPANY'
+    // not use
+    // case Application.WECOM_CUSTOMER:
+    //   return 'WECOM CUSTOMER';
+    // case Application.WECOM_CUSTOMER_GROUP:
+    //   return 'WECOM CUSTOMER GROUP'
+    // case Application.WECOM_INTERNAL:
+    //   return 'WECOM INTERNAL'
+    // case Application.WECHAT:
+    //   return 'WECHAT';
+    // case Application.WECOM_COMPANY:
+    //   return 'WECOM COMPANY'
     case Application.LINE:
       return 'LINE'
     default:
@@ -85,7 +86,7 @@ export enum PARTNER {
   ZALO = 7,
   FACEBOOK = 8,
   TELEGRAM = 9,
-  DATALYTIS = 10,
+  // DATALYTIS = 10, not use
   CM = 11,
   BRAND_SMS = 12,
   VIET_GUY = 13,
@@ -102,7 +103,7 @@ export enum PARTNER {
   DOTGO = 24,
   AURA = 25,
   GAPIT = 26,
-  WECOM = 27,
+  // WECOM = 27, not use
   MMP_MULTI_ROUTE = 28,
   YULORE = 29,
   VIET_GUY_SMPP = 30,
@@ -173,14 +174,13 @@ export const partnerStr = (id: PARTNER | null) => {
       return 'TELIN';
     case PARTNER.DOTGO:
       return 'DOTGO';
-    case PARTNER.DATALYTIS:
-      return 'DATALYTIS';
+    // not use
+    // case PARTNER.DATALYTIS:
+    //   return 'DATALYTIS';
     case PARTNER.AURA:
       return 'AURA';
     case PARTNER.GAPIT:
       return 'GAPIT';
-    case PARTNER.WECOM:
-      return 'WECOM'
     case PARTNER.MMP_MULTI_ROUTE:
       return 'MMP Multi Route'
     case PARTNER.YULORE:
@@ -211,6 +211,9 @@ export const partnerStr = (id: PARTNER | null) => {
       return 'TENCENT'
     case PARTNER.SGLOBAL:
       return 'SGLOBAL'
+    // not use
+    // case PARTNER.WECOM:
+    //   return 'WECOM'
     case PARTNER.LINE:
       return 'LINE'
     case PARTNER.VAS:
@@ -232,11 +235,12 @@ export const isBotApplication = (appId: string | number) => {
     Application.GOOGLE_BUSINESS,
     Application.LIVE_CHAT,
     Application.INSTAGRAM,
-    Application.WECOM_CUSTOMER,
-    Application.WECOM_CUSTOMER_GROUP,
-    Application.WECOM_INTERNAL,
-    Application.WECHAT,
-    Application.WECOM_COMPANY,
+    // not use
+    // Application.WECOM_CUSTOMER,
+    // Application.WECOM_CUSTOMER_GROUP,
+    // Application.WECOM_INTERNAL,
+    // Application.WECHAT,
+    // Application.WECOM_COMPANY,
     Application.LINE
   ].includes(Number(appId));
 };

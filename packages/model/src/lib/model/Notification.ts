@@ -25,7 +25,7 @@ export enum MessageEvent {
   BULK_DONE = 'bulk.done',
   BULK_FINISHED = 'bulk.finished',
   WEBHOOK = 'webhook',
-  VNA_SUMMARY_CHECK_IN_REPORT = 'VNA_SUMMARY_CHECK_IN_REPORT',
+  // VNA_SUMMARY_CHECK_IN_REPORT = 'VNA_SUMMARY_CHECK_IN_REPORT', not use
   CONVERSATION_MESSAGE = 'conversation.message',
   CONVERSATION_LIVE_AGENT = 'conversation.live_agent',
   TICKET_ASSIGN = 'ticket.assign',
@@ -37,9 +37,9 @@ export enum MessageEvent {
   TICKET_MENTION = 'ticket.mention', // User is @mentioned in an internal message
   TICKET_ASSIGN_AWAY_AGENT = 'ticket.assign_away_agent', // Ticket assigned to an agent who is away → Team Managers
   USER_INVITE = 'user.invite',
-  ORDER_CREATE = 'order.create',
-  ORDER_SIM_INFO = 'order.sim_info',
-  ORDER_STATUS = 'order.status',
+  // ORDER_CREATE = 'order.create', not use
+  // ORDER_SIM_INFO = 'order.sim_info', not use
+  // ORDER_STATUS = 'order.status', not use
   MONITOR_ALERT = 'monitor.alert',
   EMAIL_REGISTER = 'email.register',
   RESET_PASSWORD = 'reset.password',
@@ -103,12 +103,13 @@ export const mappingNotificationMessageToType = (messageEvent: MessageEvent): No
       return NotificationType.EMAIL_REGISTER;
     case MessageEvent.MONITOR_ALERT:
       return NotificationType.MONITOR_ALERT;
-    case MessageEvent.ORDER_CREATE:
-      return NotificationType.ORDER_CREATE;
-    case MessageEvent.ORDER_STATUS:
-      return NotificationType.ORDER_STATUS;
-    case MessageEvent.ORDER_SIM_INFO:
-      return NotificationType.ORDER_SIM_INFO;
+    // not use
+    // case MessageEvent.ORDER_CREATE:
+    //   return NotificationType.ORDER_CREATE;
+    // case MessageEvent.ORDER_STATUS:
+    //   return NotificationType.ORDER_STATUS;
+    // case MessageEvent.ORDER_SIM_INFO:
+    //   return NotificationType.ORDER_SIM_INFO;
     case MessageEvent.USER_INVITE:
       return NotificationType.USER_INVITE;
     case MessageEvent.BACKGROUND_TASK:
@@ -137,8 +138,9 @@ export const mappingNotificationMessageToType = (messageEvent: MessageEvent): No
       return NotificationType.TEMPLATE_REQUEST;
     case MessageEvent.WEBHOOK:
       return NotificationType.WEBHOOK;
-    case MessageEvent.VNA_SUMMARY_CHECK_IN_REPORT:
-      return NotificationType.VNA_SUMMARY_CHECK_IN_REPORT;
+    // not use
+    // case MessageEvent.VNA_SUMMARY_CHECK_IN_REPORT:
+    //   return NotificationType.VNA_SUMMARY_CHECK_IN_REPORT;
     case MessageEvent.TICKET_ASSIGN:
       return NotificationType.TICKET_ASSIGN;
     case MessageEvent.COMPANY_KYC_REQUEST:

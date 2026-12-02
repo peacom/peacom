@@ -217,50 +217,51 @@ export const PERMISSION_OA_LIST: Record<number, ActionDescription> = {
   },
 };
 
-export const PERMISSION_AIRLINE_LIST: Record<number, ActionDescription> = {
-  [PERMISSION.AIRLINE_DASHBOARD.GENERAL]: {
-    actionId: PERMISSION.AIRLINE_DASHBOARD.GENERAL,
-    name: 'Dashboard General',
-    description: 'View Dashboard General',
-    enableType: false,
-  },
-  [PERMISSION.INTERNAL_AIRLINE.READ]: {
-    actionId: PERMISSION.INTERNAL_AIRLINE.READ,
-    name: 'Read',
-    description: 'View information about flight, passenger',
-    enableType: false,
-  },
-  [PERMISSION.INTERNAL_AIRLINE.IMPORT]: {
-    actionId: PERMISSION.INTERNAL_AIRLINE.IMPORT,
-    name: 'Import Flight, Passenger',
-    enableType: false,
-  },
-  [PERMISSION.INTERNAL_AIRLINE.SEND_MESSAGE]: {
-    actionId: PERMISSION.INTERNAL_AIRLINE.SEND_MESSAGE,
-    name: 'Send Message',
-    description: 'Broadcast message to each passenger.',
-    enableType: false,
-  },
-  [PERMISSION.INTERNAL_AIRLINE.EDIT_PASSENGER]: {
-    actionId: PERMISSION.INTERNAL_AIRLINE.EDIT_PASSENGER,
-    name: 'Update passenger',
-    enableType: false,
-    description:
-      'Update passenger information in MMP, not effect to airline system',
-  },
-  [PERMISSION.INTERNAL_AIRLINE.BROADCAST]: {
-    actionId: PERMISSION.INTERNAL_AIRLINE.BROADCAST,
-    name: 'Broadcast Message',
-    enableType: false,
-    description: 'Broadcast message to all passenger of one flight.',
-  },
-  [PERMISSION.INTERNAL_AIRLINE.SETTING]: {
-    actionId: PERMISSION.INTERNAL_AIRLINE.SETTING,
-    name: 'Setting',
-    enableType: false,
-    description: 'Configuration for airline',
-  },
-};
+// not use
+// export const PERMISSION_AIRLINE_LIST: Record<number, ActionDescription> = {
+//   [PERMISSION.AIRLINE_DASHBOARD.GENERAL]: {
+//     actionId: PERMISSION.AIRLINE_DASHBOARD.GENERAL,
+//     name: 'Dashboard General',
+//     description: 'View Dashboard General',
+//     enableType: false,
+//   },
+//   [PERMISSION.INTERNAL_AIRLINE.READ]: {
+//     actionId: PERMISSION.INTERNAL_AIRLINE.READ,
+//     name: 'Read',
+//     description: 'View information about flight, passenger',
+//     enableType: false,
+//   },
+//   [PERMISSION.INTERNAL_AIRLINE.IMPORT]: {
+//     actionId: PERMISSION.INTERNAL_AIRLINE.IMPORT,
+//     name: 'Import Flight, Passenger',
+//     enableType: false,
+//   },
+//   [PERMISSION.INTERNAL_AIRLINE.SEND_MESSAGE]: {
+//     actionId: PERMISSION.INTERNAL_AIRLINE.SEND_MESSAGE,
+//     name: 'Send Message',
+//     description: 'Broadcast message to each passenger.',
+//     enableType: false,
+//   },
+//   [PERMISSION.INTERNAL_AIRLINE.EDIT_PASSENGER]: {
+//     actionId: PERMISSION.INTERNAL_AIRLINE.EDIT_PASSENGER,
+//     name: 'Update passenger',
+//     enableType: false,
+//     description:
+//       'Update passenger information in MMP, not effect to airline system',
+//   },
+//   [PERMISSION.INTERNAL_AIRLINE.BROADCAST]: {
+//     actionId: PERMISSION.INTERNAL_AIRLINE.BROADCAST,
+//     name: 'Broadcast Message',
+//     enableType: false,
+//     description: 'Broadcast message to all passenger of one flight.',
+//   },
+//   [PERMISSION.INTERNAL_AIRLINE.SETTING]: {
+//     actionId: PERMISSION.INTERNAL_AIRLINE.SETTING,
+//     name: 'Setting',
+//     enableType: false,
+//     description: 'Configuration for airline',
+//   },
+// };
 
 export const PERMISSION_PHONE_BULK_CHECK: Record<number, ActionDescription> = {
   [PERMISSION.PHONE_BULK_CHECK.READ]: {
@@ -829,91 +830,94 @@ export const PERMISSION_SEGMENT_LIST: Record<number, ActionDescription> = {
   },
 };
 
-export const PERMISSION_PRODUCT_LIST: Record<number, ActionDescription> = {
-  [PERMISSION.PRODUCT.CREATE]: {
-    actionId: PERMISSION.PRODUCT.CREATE,
-    name: 'Create',
-    enableType: false,
-  },
-  [PERMISSION.PRODUCT.READ]: {
-    actionId: PERMISSION.PRODUCT.READ,
-    name: 'Read',
-    enableType: false,
-  },
-  [PERMISSION.PRODUCT.UPDATE]: {
-    actionId: PERMISSION.PRODUCT.UPDATE,
-    name: 'Update',
-    enableType: false,
-  },
-  [PERMISSION.PRODUCT.DELETE]: {
-    actionId: PERMISSION.PRODUCT.DELETE,
-    name: 'Delete',
-    enableType: false,
-  },
-  [PERMISSION.PRODUCT.SETTING]: {
-    actionId: PERMISSION.PRODUCT.SETTING,
-    name: 'Setting',
-    enableType: false,
-  },
-  [PERMISSION.PRODUCT.IMPORT_SYSTEM]: {
-    actionId: PERMISSION.PRODUCT.IMPORT_SYSTEM,
-    name: 'System Import',
-    enableType: false,
-  },
-};
+// not use
+// export const PERMISSION_PRODUCT_LIST: Record<number, ActionDescription> = {
+//   [PERMISSION.PRODUCT.CREATE]: {
+//     actionId: PERMISSION.PRODUCT.CREATE,
+//     name: 'Create',
+//     enableType: false,
+//   },
+//   [PERMISSION.PRODUCT.READ]: {
+//     actionId: PERMISSION.PRODUCT.READ,
+//     name: 'Read',
+//     enableType: false,
+//   },
+//   [PERMISSION.PRODUCT.UPDATE]: {
+//     actionId: PERMISSION.PRODUCT.UPDATE,
+//     name: 'Update',
+//     enableType: false,
+//   },
+//   [PERMISSION.PRODUCT.DELETE]: {
+//     actionId: PERMISSION.PRODUCT.DELETE,
+//     name: 'Delete',
+//     enableType: false,
+//   },
+//   [PERMISSION.PRODUCT.SETTING]: {
+//     actionId: PERMISSION.PRODUCT.SETTING,
+//     name: 'Setting',
+//     enableType: false,
+//   },
+//   [PERMISSION.PRODUCT.IMPORT_SYSTEM]: {
+//     actionId: PERMISSION.PRODUCT.IMPORT_SYSTEM,
+//     name: 'System Import',
+//     enableType: false,
+//   },
+// };
 
-export const PERMISSION_PRODUCT_CATEGORY_LIST: Record<
-  number,
-  ActionDescription
-> = {
-  [PERMISSION.PRODUCT_CATEGORY.CREATE]: {
-    actionId: PERMISSION.PRODUCT_CATEGORY.CREATE,
-    name: 'Create',
-    enableType: false,
-  },
-  [PERMISSION.PRODUCT_CATEGORY.READ]: {
-    actionId: PERMISSION.PRODUCT_CATEGORY.READ,
-    name: 'Read',
-    enableType: false,
-  },
-  [PERMISSION.PRODUCT_CATEGORY.UPDATE]: {
-    actionId: PERMISSION.PRODUCT_CATEGORY.UPDATE,
-    name: 'Update',
-    enableType: false,
-  },
-  [PERMISSION.PRODUCT_CATEGORY.DELETE]: {
-    actionId: PERMISSION.PRODUCT_CATEGORY.DELETE,
-    name: 'Delete',
-    enableType: false,
-  },
-};
+// not use
+// export const PERMISSION_PRODUCT_CATEGORY_LIST: Record<
+//   number,
+//   ActionDescription
+// > = {
+//   [PERMISSION.PRODUCT_CATEGORY.CREATE]: {
+//     actionId: PERMISSION.PRODUCT_CATEGORY.CREATE,
+//     name: 'Create',
+//     enableType: false,
+//   },
+//   [PERMISSION.PRODUCT_CATEGORY.READ]: {
+//     actionId: PERMISSION.PRODUCT_CATEGORY.READ,
+//     name: 'Read',
+//     enableType: false,
+//   },
+//   [PERMISSION.PRODUCT_CATEGORY.UPDATE]: {
+//     actionId: PERMISSION.PRODUCT_CATEGORY.UPDATE,
+//     name: 'Update',
+//     enableType: false,
+//   },
+//   [PERMISSION.PRODUCT_CATEGORY.DELETE]: {
+//     actionId: PERMISSION.PRODUCT_CATEGORY.DELETE,
+//     name: 'Delete',
+//     enableType: false,
+//   },
+// };
 
-export const PERMISSION_INVOICE_LIST: Record<number, ActionDescription> = {
-  [PERMISSION.INVOICE.CREATE]: {
-    actionId: PERMISSION.INVOICE.CREATE,
-    name: 'Create',
-    enableType: true,
-    listType: OwnerTypeList,
-  },
-  [PERMISSION.INVOICE.READ]: {
-    actionId: PERMISSION.INVOICE.READ,
-    name: 'Read',
-    enableType: true,
-    listType: CompanyTypeList,
-  },
-  [PERMISSION.INVOICE.UPDATE]: {
-    actionId: PERMISSION.INVOICE.UPDATE,
-    name: 'Update',
-    enableType: true,
-    listType: CompanyTypeList,
-  },
-  [PERMISSION.INVOICE.DELETE]: {
-    actionId: PERMISSION.INVOICE.DELETE,
-    name: 'Delete',
-    enableType: true,
-    listType: CompanyTypeList,
-  },
-};
+// not use
+// export const PERMISSION_INVOICE_LIST: Record<number, ActionDescription> = {
+//   [PERMISSION.INVOICE.CREATE]: {
+//     actionId: PERMISSION.INVOICE.CREATE,
+//     name: 'Create',
+//     enableType: true,
+//     listType: OwnerTypeList,
+//   },
+//   [PERMISSION.INVOICE.READ]: {
+//     actionId: PERMISSION.INVOICE.READ,
+//     name: 'Read',
+//     enableType: true,
+//     listType: CompanyTypeList,
+//   },
+//   [PERMISSION.INVOICE.UPDATE]: {
+//     actionId: PERMISSION.INVOICE.UPDATE,
+//     name: 'Update',
+//     enableType: true,
+//     listType: CompanyTypeList,
+//   },
+//   [PERMISSION.INVOICE.DELETE]: {
+//     actionId: PERMISSION.INVOICE.DELETE,
+//     name: 'Delete',
+//     enableType: true,
+//     listType: CompanyTypeList,
+//   },
+// };
 
 export const PERMISSION_BRANCH_LIST: Record<number, ActionDescription> = {
   [PERMISSION.BRANCH.CREATE]: {
@@ -1079,28 +1083,29 @@ export const PERMISSION_SLA_LIST: Record<number, ActionDescription> = {
   },
 };
 
-export const PERMISSION_CRM_BROADCAST: Record<number, ActionDescription> = {
-  [PERMISSION.BROADCAST.CREATE]: {
-    actionId: PERMISSION.BROADCAST.CREATE,
-    name: 'Create',
-    enableType: false,
-  },
-  [PERMISSION.BROADCAST.READ]: {
-    actionId: PERMISSION.BROADCAST.READ,
-    name: 'Read',
-    enableType: false,
-  },
-  [PERMISSION.BROADCAST.UPDATE]: {
-    actionId: PERMISSION.BROADCAST.UPDATE,
-    name: 'Update',
-    enableType: false,
-  },
-  [PERMISSION.BROADCAST.DELETE]: {
-    actionId: PERMISSION.BROADCAST.DELETE,
-    name: 'Delete',
-    enableType: false,
-  },
-};
+// not use
+// export const PERMISSION_CRM_BROADCAST: Record<number, ActionDescription> = {
+//   [PERMISSION.BROADCAST.CREATE]: {
+//     actionId: PERMISSION.BROADCAST.CREATE,
+//     name: 'Create',
+//     enableType: false,
+//   },
+//   [PERMISSION.BROADCAST.READ]: {
+//     actionId: PERMISSION.BROADCAST.READ,
+//     name: 'Read',
+//     enableType: false,
+//   },
+//   [PERMISSION.BROADCAST.UPDATE]: {
+//     actionId: PERMISSION.BROADCAST.UPDATE,
+//     name: 'Update',
+//     enableType: false,
+//   },
+//   [PERMISSION.BROADCAST.DELETE]: {
+//     actionId: PERMISSION.BROADCAST.DELETE,
+//     name: 'Delete',
+//     enableType: false,
+//   },
+// };
 
 export const PERMISSION_AUDIT: Record<number, ActionDescription> = {
   [PERMISSION.AUDIT.READ]: {
@@ -1111,32 +1116,33 @@ export const PERMISSION_AUDIT: Record<number, ActionDescription> = {
   },
 };
 
-export const PERMISSION_CRM_ORDER: Record<number, ActionDescription> = {
-  [PERMISSION.ORDER.CREATE]: {
-    actionId: PERMISSION.ORDER.CREATE,
-    name: 'Create',
-    enableType: true,
-    listType: OwnerTypeList
-  },
-  [PERMISSION.ORDER.READ]: {
-    actionId: PERMISSION.ORDER.READ,
-    name: 'Read',
-    enableType: true,
-    listType: CompanyTypeList
-  },
-  [PERMISSION.ORDER.UPDATE]: {
-    actionId: PERMISSION.ORDER.UPDATE,
-    name: 'Update',
-    enableType: true,
-    listType: CompanyTypeList
-  },
-  [PERMISSION.ORDER.DELETE]: {
-    actionId: PERMISSION.ORDER.DELETE,
-    name: 'Delete',
-    enableType: true,
-    listType: CompanyTypeList
-  },
-};
+// not use
+// export const PERMISSION_CRM_ORDER: Record<number, ActionDescription> = {
+//   [PERMISSION.ORDER.CREATE]: {
+//     actionId: PERMISSION.ORDER.CREATE,
+//     name: 'Create',
+//     enableType: true,
+//     listType: OwnerTypeList
+//   },
+//   [PERMISSION.ORDER.READ]: {
+//     actionId: PERMISSION.ORDER.READ,
+//     name: 'Read',
+//     enableType: true,
+//     listType: CompanyTypeList
+//   },
+//   [PERMISSION.ORDER.UPDATE]: {
+//     actionId: PERMISSION.ORDER.UPDATE,
+//     name: 'Update',
+//     enableType: true,
+//     listType: CompanyTypeList
+//   },
+//   [PERMISSION.ORDER.DELETE]: {
+//     actionId: PERMISSION.ORDER.DELETE,
+//     name: 'Delete',
+//     enableType: true,
+//     listType: CompanyTypeList
+//   },
+// };
 
 export const PERMISSION_FUNCTION_TARIFF: Record<number, ActionDescription> = {
   [PERMISSION.FUNCTION_TARIFF.CREATE]: {
@@ -1250,36 +1256,37 @@ export const PERMISSION_SYSTEM: Record<number, ActionDescription> = {
   }
 }
 
-export const PERMISSION_PRODUCT_PARTNER_LIST: Record<
-  number,
-  ActionDescription
-> = {
-  [PERMISSION.PRODUCT_PARTNER.CREATE]: {
-    actionId: PERMISSION.PRODUCT_PARTNER.CREATE,
-    name: 'Create',
-    enableType: false,
-  },
-  [PERMISSION.PRODUCT_PARTNER.READ]: {
-    actionId: PERMISSION.PRODUCT_PARTNER.READ,
-    name: 'Read',
-    enableType: false,
-  },
-  [PERMISSION.PRODUCT_PARTNER.UPDATE]: {
-    actionId: PERMISSION.PRODUCT_PARTNER.UPDATE,
-    name: 'Update',
-    enableType: false,
-  },
-  [PERMISSION.PRODUCT_PARTNER.DELETE]: {
-    actionId: PERMISSION.PRODUCT_PARTNER.DELETE,
-    name: 'Delete',
-    enableType: false,
-  },
-  [PERMISSION.PRODUCT_PARTNER.DASHBOARD_ESIM]: {
-    actionId: PERMISSION.PRODUCT_PARTNER.DASHBOARD_ESIM,
-    name: "Summary of eSims",
-    enableType: false,
-  }
-};
+// not use
+// export const PERMISSION_PRODUCT_PARTNER_LIST: Record<
+//   number,
+//   ActionDescription
+// > = {
+//   [PERMISSION.PRODUCT_PARTNER.CREATE]: {
+//     actionId: PERMISSION.PRODUCT_PARTNER.CREATE,
+//     name: 'Create',
+//     enableType: false,
+//   },
+//   [PERMISSION.PRODUCT_PARTNER.READ]: {
+//     actionId: PERMISSION.PRODUCT_PARTNER.READ,
+//     name: 'Read',
+//     enableType: false,
+//   },
+//   [PERMISSION.PRODUCT_PARTNER.UPDATE]: {
+//     actionId: PERMISSION.PRODUCT_PARTNER.UPDATE,
+//     name: 'Update',
+//     enableType: false,
+//   },
+//   [PERMISSION.PRODUCT_PARTNER.DELETE]: {
+//     actionId: PERMISSION.PRODUCT_PARTNER.DELETE,
+//     name: 'Delete',
+//     enableType: false,
+//   },
+//   [PERMISSION.PRODUCT_PARTNER.DASHBOARD_ESIM]: {
+//     actionId: PERMISSION.PRODUCT_PARTNER.DASHBOARD_ESIM,
+//     name: "Summary of eSims",
+//     enableType: false,
+//   }
+// };
 
 export const PERMISSION_LANDING_PAGE: Record<number, ActionDescription> = {
   [PERMISSION.LANDING_PAGE.READ]: {
@@ -1303,27 +1310,28 @@ export const PERMISSION_LANDING_PAGE: Record<number, ActionDescription> = {
   },
 }
 
-export const PERMISSION_INVENTORY: Record<number, ActionDescription> = {
-  [PERMISSION.INVENTORY.READ]: {
-    actionId: PERMISSION.INVENTORY.READ,
-    name: 'Read',
-    enableType: false
-  },
-  [PERMISSION.INVENTORY.CREATE]: {
-    actionId: PERMISSION.INVENTORY.CREATE,
-    name: 'Create',
-    enableType: false
-  },
-  [PERMISSION.INVENTORY.UPDATE]: {
-    actionId: PERMISSION.INVENTORY.UPDATE,
-    name: 'Update',
-    enableType: false
-  }, [PERMISSION.INVENTORY.DELETE]: {
-    actionId: PERMISSION.INVENTORY.DELETE,
-    name: 'Delete',
-    enableType: false
-  },
-}
+// not use
+// export const PERMISSION_INVENTORY: Record<number, ActionDescription> = {
+//   [PERMISSION.INVENTORY.READ]: {
+//     actionId: PERMISSION.INVENTORY.READ,
+//     name: 'Read',
+//     enableType: false
+//   },
+//   [PERMISSION.INVENTORY.CREATE]: {
+//     actionId: PERMISSION.INVENTORY.CREATE,
+//     name: 'Create',
+//     enableType: false
+//   },
+//   [PERMISSION.INVENTORY.UPDATE]: {
+//     actionId: PERMISSION.INVENTORY.UPDATE,
+//     name: 'Update',
+//     enableType: false
+//   }, [PERMISSION.INVENTORY.DELETE]: {
+//     actionId: PERMISSION.INVENTORY.DELETE,
+//     name: 'Delete',
+//     enableType: false
+//   },
+// }
 
 export const PERMISSION_COUPON: Record<number, ActionDescription> = {
   [PERMISSION.COUPON.READ]: {
@@ -1458,42 +1466,44 @@ export const PERMISSION_STORAGE: Record<number, ActionDescription> = {
   }
 }
 
-export const PERMISSION_ECOMMERCE_ORDER: Record<number, ActionDescription> = {
-  [PERMISSION.ECOMMERCE_ORDER.READ]: {
-    actionId: PERMISSION.ECOMMERCE_ORDER.READ,
-    name: 'Read',
-    enableType: true,
-    listType: SystemAdminTypeList,
-  },
-  [PERMISSION.ECOMMERCE_ORDER.UPDATE]: {
-    actionId: PERMISSION.ECOMMERCE_ORDER.UPDATE,
-    name: 'Update',
-    enableType: true,
-    listType: SystemAdminTypeList,
-  },
-};
+// not use
+// export const PERMISSION_ECOMMERCE_ORDER: Record<number, ActionDescription> = {
+//   [PERMISSION.ECOMMERCE_ORDER.READ]: {
+//     actionId: PERMISSION.ECOMMERCE_ORDER.READ,
+//     name: 'Read',
+//     enableType: true,
+//     listType: SystemAdminTypeList,
+//   },
+//   [PERMISSION.ECOMMERCE_ORDER.UPDATE]: {
+//     actionId: PERMISSION.ECOMMERCE_ORDER.UPDATE,
+//     name: 'Update',
+//     enableType: true,
+//     listType: SystemAdminTypeList,
+//   },
+// };
 
-export const PERMISSION_PRODUCT_SERVICE: Record<number, ActionDescription> = {
-  [PERMISSION.PRODUCT_SERVICE.READ]: {
-    actionId: PERMISSION.PRODUCT_SERVICE.READ,
-    name: 'Read',
-    enableType: false
-  },
-  [PERMISSION.PRODUCT_SERVICE.CREATE]: {
-    actionId: PERMISSION.PRODUCT_SERVICE.CREATE,
-    name: 'Create',
-    enableType: false
-  },
-  [PERMISSION.PRODUCT_SERVICE.UPDATE]: {
-    actionId: PERMISSION.PRODUCT_SERVICE.UPDATE,
-    name: 'Update',
-    enableType: false
-  }, [PERMISSION.PRODUCT_SERVICE.DELETE]: {
-    actionId: PERMISSION.PRODUCT_SERVICE.DELETE,
-    name: 'Delete',
-    enableType: false
-  },
-}
+// not use
+// export const PERMISSION_PRODUCT_SERVICE: Record<number, ActionDescription> = {
+//   [PERMISSION.PRODUCT_SERVICE.READ]: {
+//     actionId: PERMISSION.PRODUCT_SERVICE.READ,
+//     name: 'Read',
+//     enableType: false
+//   },
+//   [PERMISSION.PRODUCT_SERVICE.CREATE]: {
+//     actionId: PERMISSION.PRODUCT_SERVICE.CREATE,
+//     name: 'Create',
+//     enableType: false
+//   },
+//   [PERMISSION.PRODUCT_SERVICE.UPDATE]: {
+//     actionId: PERMISSION.PRODUCT_SERVICE.UPDATE,
+//     name: 'Update',
+//     enableType: false
+//   }, [PERMISSION.PRODUCT_SERVICE.DELETE]: {
+//     actionId: PERMISSION.PRODUCT_SERVICE.DELETE,
+//     name: 'Delete',
+//     enableType: false
+//   },
+// }
 
 export const PERMISSION_SURVEY_SERVICE: Record<number, ActionDescription> = {
   [PERMISSION.SURVEY.READ]: {
@@ -1517,24 +1527,25 @@ export const PERMISSION_SURVEY_SERVICE: Record<number, ActionDescription> = {
   },
 }
 
-export const PERMISSION_EC_WAREHOUSE: Record<number, ActionDescription> = {
-  [PERMISSION.EC_WAREHOUSE.READ]: {
-    actionId: PERMISSION.EC_WAREHOUSE.READ,
-    name: 'Read',
-    enableType: false
-  },
-  [PERMISSION.EC_WAREHOUSE.CREATE]: {
-    actionId: PERMISSION.EC_WAREHOUSE.CREATE,
-    name: 'Create',
-    enableType: false
-  },
-  [PERMISSION.EC_WAREHOUSE.UPDATE]: {
-    actionId: PERMISSION.EC_WAREHOUSE.UPDATE,
-    name: 'Update',
-    enableType: false
-  }, [PERMISSION.EC_WAREHOUSE.DELETE]: {
-    actionId: PERMISSION.EC_WAREHOUSE.DELETE,
-    name: 'Delete',
-    enableType: false
-  }
-}
+// not use
+// export const PERMISSION_EC_WAREHOUSE: Record<number, ActionDescription> = {
+//   [PERMISSION.EC_WAREHOUSE.READ]: {
+//     actionId: PERMISSION.EC_WAREHOUSE.READ,
+//     name: 'Read',
+//     enableType: false
+//   },
+//   [PERMISSION.EC_WAREHOUSE.CREATE]: {
+//     actionId: PERMISSION.EC_WAREHOUSE.CREATE,
+//     name: 'Create',
+//     enableType: false
+//   },
+//   [PERMISSION.EC_WAREHOUSE.UPDATE]: {
+//     actionId: PERMISSION.EC_WAREHOUSE.UPDATE,
+//     name: 'Update',
+//     enableType: false
+//   }, [PERMISSION.EC_WAREHOUSE.DELETE]: {
+//     actionId: PERMISSION.EC_WAREHOUSE.DELETE,
+//     name: 'Delete',
+//     enableType: false
+//   }
+// }

@@ -49,20 +49,22 @@ export const PERMISSION = {
     START_STOP: 39,
     SETTING: 160,
   },
-  AIRLINE_DASHBOARD: {
-    GENERAL: 26,
-  },
-  INTERNAL_AIRLINE: {
-    READ: 27,
-    CREATE: 28, // NOT USED
-    UPDATE: 29, // NOT USED
-    DELETE: 30, // NOT USED
-    IMPORT: 62,
-    SEND_MESSAGE: 63,
-    SETTING: 64,
-    EDIT_PASSENGER: 65,
-    BROADCAST: 72,
-  },
+  // not use
+  // AIRLINE_DASHBOARD: {
+  //   GENERAL: 26,
+  // },
+  // not use
+  // INTERNAL_AIRLINE: {
+  //   READ: 27,
+  //   CREATE: 28, // NOT USED
+  //   UPDATE: 29, // NOT USED
+  //   DELETE: 30, // NOT USED
+  //   IMPORT: 62,
+  //   SEND_MESSAGE: 63,
+  //   SETTING: 64,
+  //   EDIT_PASSENGER: 65,
+  //   BROADCAST: 72,
+  // },
   PHONE_BULK_CHECK: {
     READ: 31,
     CREATE: 32,
@@ -199,20 +201,22 @@ export const PERMISSION = {
     UPDATE: 115,
     DELETE: 116,
   },
-  PRODUCT: {
-    READ: 117,
-    CREATE: 118,
-    UPDATE: 119,
-    DELETE: 120,
-    SETTING: 176,
-    IMPORT_SYSTEM: 220
-  },
-  INVOICE: {
-    READ: 121,
-    CREATE: 122,
-    UPDATE: 123,
-    DELETE: 124,
-  },
+  // not use
+  // PRODUCT: {
+  //   READ: 117,
+  //   CREATE: 118,
+  //   UPDATE: 119,
+  //   DELETE: 120,
+  //   SETTING: 176,
+  //   IMPORT_SYSTEM: 220
+  // },
+  // not use
+  // INVOICE: {
+  //   READ: 121,
+  //   CREATE: 122,
+  //   UPDATE: 123,
+  //   DELETE: 124,
+  // },
   BRANCH: {
     READ: 125,
     CREATE: 126,
@@ -231,12 +235,13 @@ export const PERMISSION = {
     UPDATE: 135,
     DELETE: 136,
   },
-  PRODUCT_CATEGORY: {
-    READ: 137,
-    CREATE: 138,
-    UPDATE: 139,
-    DELETE: 140,
-  },
+  // not use
+  // PRODUCT_CATEGORY: {
+  //   READ: 137,
+  //   CREATE: 138,
+  //   UPDATE: 139,
+  //   DELETE: 140,
+  // },
   COMPANY_MEMBER: {
     READ: 141,
     CREATE: 142,
@@ -259,28 +264,31 @@ export const PERMISSION = {
     DELETE: 157,
     SETTING: 158,
   },
-  PAYMENT: {
-    READ: 162,
-    SETTING: 163,
-    CREATE: 168,
-    UPDATE: 169,
-    DELETE: 170,
-  },
-  BROADCAST: {
-    CREATE: 164,
-    UPDATE: 166,
-    DELETE: 167,
-    READ: 165,
-  },
+  // not use
+  // PAYMENT: {
+  //   READ: 162,
+  //   SETTING: 163,
+  //   CREATE: 168,
+  //   UPDATE: 169,
+  //   DELETE: 170,
+  // },
+  // not use
+  // BROADCAST: {
+  //   CREATE: 164,
+  //   UPDATE: 166,
+  //   DELETE: 167,
+  //   READ: 165,
+  // },
   AUDIT: {
     READ: 171,
   },
-  ORDER: {
-    READ: 172,
-    CREATE: 173,
-    UPDATE: 174,
-    DELETE: 175,
-  },
+  // not use
+  // ORDER: {
+  //   READ: 172,
+  //   CREATE: 173,
+  //   UPDATE: 174,
+  //   DELETE: 175,
+  // },
   FUNCTION_TARIFF: {
     READ: 178,
     CREATE: 179,
@@ -303,13 +311,14 @@ export const PERMISSION = {
     RCS_LAUNCH: 255,
     SYNC_CONVERSATION: 256
   },
-  PRODUCT_PARTNER: {
-    READ: 198,
-    CREATE: 199,
-    UPDATE: 200,
-    DELETE: 201,
-    DASHBOARD_ESIM: 213
-  },
+  // not use
+  // PRODUCT_PARTNER: {
+  //   READ: 198,
+  //   CREATE: 199,
+  //   UPDATE: 200,
+  //   DELETE: 201,
+  //   DASHBOARD_ESIM: 213
+  // },
   MONITOR: {
     BULK: 204
   },
@@ -319,12 +328,13 @@ export const PERMISSION = {
     UPDATE: 207,
     DELETE: 208
   },
-  INVENTORY: {
-    READ: 209,
-    CREATE: 210,
-    UPDATE: 211,
-    DELETE: 212
-  },
+  // not use
+  // INVENTORY: {
+  //   READ: 209,
+  //   CREATE: 210,
+  //   UPDATE: 211,
+  //   DELETE: 212
+  // },
   COUPON: {
     READ: 215,
     CREATE: 216,
@@ -367,28 +377,31 @@ export const PERMISSION = {
   FINANCE:{
     MARGIN: 245
   },
-  ECOMMERCE_ORDER: {
-    READ: 249,
-    UPDATE: 250,
-  },
-  PRODUCT_SERVICE: {
-    READ: 251,
-    CREATE: 252,
-    UPDATE: 253,
-    DELETE: 254
-  },
+  // not use
+  // ECOMMERCE_ORDER: {
+  //   READ: 249,
+  //   UPDATE: 250,
+  // },
+  // not use
+  // PRODUCT_SERVICE: {
+  //   READ: 251,
+  //   CREATE: 252,
+  //   UPDATE: 253,
+  //   DELETE: 254
+  // },
   SURVEY: {
     READ: 257,
     CREATE: 258,
     UPDATE: 259,
     DELETE: 260
   },
-  EC_WAREHOUSE: {
-    READ: 261,
-    CREATE: 262,
-    UPDATE: 263,
-    DELETE: 264
-  }
+  // not use
+  // EC_WAREHOUSE: {
+  //   READ: 261,
+  //   CREATE: 262,
+  //   UPDATE: 263,
+  //   DELETE: 264
+  // }
 };
 
 // MAX= 264

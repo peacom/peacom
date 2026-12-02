@@ -34,16 +34,17 @@ export const getApplicationQueueName = (applicationId: Application) => {
       return 'TELEGRAM_GATEWAY';
     case Application.INSTAGRAM:
       return 'INSTAGRAM';
-    case Application.WECOM_CUSTOMER:
-      return 'WECOM_CUSTOMER';
-    case Application.WECOM_CUSTOMER_GROUP:
-      return 'WECOM_CUSTOMER_GROUP'
-    case Application.WECOM_INTERNAL:
-      return 'WECOM_INTERNAL'
-    case Application.WECHAT:
-      return 'WECHAT';
-    case Application.WECOM_COMPANY:
-      return 'WECOM_COMPANY'
+    // not use
+    // case Application.WECOM_CUSTOMER:
+    //   return 'WECOM_CUSTOMER';
+    // case Application.WECOM_CUSTOMER_GROUP:
+    //   return 'WECOM_CUSTOMER_GROUP'
+    // case Application.WECOM_INTERNAL:
+    //   return 'WECOM_INTERNAL'
+    // case Application.WECHAT:
+    //   return 'WECHAT';
+    // case Application.WECOM_COMPANY:
+    //   return 'WECOM_COMPANY'
     case Application.LINE:
       return 'LINE'
     default:

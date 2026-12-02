@@ -1,8 +1,8 @@
 export enum PURPOSE_PROPERTY {
   CUSTOMER = 1,
-  PRODUCT = 2,
-  BROADCAST = 3,
-  ORDER_PRODUCT_DETAIL = 4
+  // PRODUCT = 2, not use
+  BROADCAST = 3
+  // ORDER_PRODUCT_DETAIL = 4, not use
 }
 
 export enum TYPE_PROPERTY {
