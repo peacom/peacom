@@ -188,6 +188,9 @@ export const LIST_MASTER_COMPANY_PERMISSION = [
   { permission: PERMISSION.CHAT.READ, type: AclActionType.FULL },
   { permission: PERMISSION.CHAT.LIVE_AGENT, type: AclActionType.FULL },
   { permission: PERMISSION.CHAT.DASHBOARD, type: AclActionType.FULL },
+  { permission: PERMISSION.CHAT.REPORT, type: AclActionType.FULL },
+  { permission: PERMISSION.CHAT.INTERNAL, type: AclActionType.FULL },
+  { permission: PERMISSION.CHAT.TRANSFER_TEAM_MEMBER, type: AclActionType.FULL },
   /* INVENTORY */
   // not use
   // { permission: PERMISSION.INVENTORY.READ, type: AclActionType.FULL },
