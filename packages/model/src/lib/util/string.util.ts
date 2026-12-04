@@ -289,6 +289,14 @@ export function templateMessageParamsReplace(rawMessage: any, replaceFunc: Funct
       const textParams = parseTemplatePartner(rawMessage.message);
       addParams(textParams);
       break;
+    case MESSAGE_TYPE.TEXT_WITH_ATTACHMENT:
+      if (hasText(rawMessage.message)) {
+        addParams(parseTemplatePartner(rawMessage.message));
+      }
+      if (hasText(rawMessage.fileUrl)) {
+        addParams(parseTemplatePartner(rawMessage.fileUrl));
+      }
+      break;
     case MESSAGE_TYPE.PICTURE:
     case MESSAGE_TYPE.FILE:
     case MESSAGE_TYPE.VIDEO:
@@ -372,6 +380,14 @@ export function templateMessageParamsReplace(rawMessage: any, replaceFunc: Funct
   switch (type) {
     case MESSAGE_TYPE.TEXT:
       newRawMessage.message = replaceString(newRawMessage.message);
+      break;
+    case MESSAGE_TYPE.TEXT_WITH_ATTACHMENT:
+      if (hasText(newRawMessage.message)) {
+        newRawMessage.message = replaceString(newRawMessage.message);
+      }
+      if (hasText(newRawMessage.fileUrl)) {
+        newRawMessage.fileUrl = replaceString(newRawMessage.fileUrl);
+      }
       break;
     case MESSAGE_TYPE.PICTURE:
     case MESSAGE_TYPE.FILE:

@@ -5,6 +5,7 @@ import { WhatsappTemplate } from './sinch';
 import { ZaloZnsTemmplateParam } from './zalo';
 import { TemplateMessageSource } from './TemplateMessage';
 import { WhatsappInteractive } from './infobip';
+import { RcsMultipartOrder } from './rcs';
 
 export enum MESSAGE_CONTENT_TYPE {
   EVENT = 1, // DELIVERY STATUS
@@ -338,6 +339,7 @@ export interface RawMessage {
   suggestions?: Array<RawMessageSuggestion>;
   allowMultiple?: boolean;
   attachments?: Array<FileInfo>;
+  multipartOrder?: RcsMultipartOrder;
   listPicker?: Array<PickListItem>;
   receivedMessage?: ReceivedMessage;
   replyMessage?: ReplyMessage;

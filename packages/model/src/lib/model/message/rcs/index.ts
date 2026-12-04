@@ -78,3 +78,17 @@ export enum RcsRevokeResult {
 export enum RcsReadReceiptResult {
   READ_SENT = 'READ_SENT',
 }
+
+export enum RcsMultipartOrder {
+  TEXT_FILE = 'text,file',
+  FILE_TEXT = 'file,text',
+}
+
+export const RCS_MULTIPART_PARTNERS: number[] = [PARTNER.TANLA, PARTNER.IOH];
+
+export const RCS_MULTIPART_FILE_MAX_SIZE = 10 * 1024 * 1024;
+
+export const RCS_MULTIPART_TEXT_MAX_LENGTH = 2500;
+
+export const isRcsMultipartSupported = (partnerId?: number | string | null): boolean =>
+  RCS_MULTIPART_PARTNERS.includes(Number(partnerId));
