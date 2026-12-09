@@ -131,6 +131,12 @@ export const PERMISSION_CONTACT_LIST: Record<number, ActionDescription> = {
     enableType: true,
     listType: BoAdminTypeList,
   },
+  [PERMISSION.CONTACT.EXPORT]: {
+    actionId: PERMISSION.CONTACT.EXPORT,
+    name: 'Export',
+    enableType: true,
+    listType: CompanyTypeList
+  },
 };
 
 export const PERMISSION_BOT_LIST: Record<number, ActionDescription> = {
