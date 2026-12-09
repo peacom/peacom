@@ -6,7 +6,7 @@ export enum AclActionType {
   SYSTEM_ADMIN = 5,
 }
 
-// max=266
+// max=267
 
 export const PERMISSION = {
   COMPANY: {
@@ -31,6 +31,7 @@ export const PERMISSION = {
     DELETE: 8,
     VISIBLE_PHONE: 196,
     SECURE: 202,
+    EXPORT: 267, // Export contacts to a file (background task)
   },
   BOT: {
     READ: 15,
