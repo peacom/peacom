@@ -45,6 +45,7 @@ export enum MessageEvent {
   RESET_PASSWORD = 'reset.password',
   RESEND_EMAIL = 'resend.email',
   CREATE_USER = 'create.user',
+  AI_QUOTA_WARNING = 'ai.quota_warning',
 }
 
 // We're migrating using MessageEvent to NotificationType (number) for faster index
@@ -89,6 +90,7 @@ export enum NotificationType {
   TICKET_TEAM_MANAGER_ASSIGNED,
   TICKET_MENTION,
   TICKET_ASSIGN_AWAY_AGENT,
+  AI_QUOTA_WARNING,
 }
 
 export const mappingNotificationMessageToType = (messageEvent: MessageEvent): NotificationType => {
@@ -173,6 +175,8 @@ export const mappingNotificationMessageToType = (messageEvent: MessageEvent): No
       return NotificationType.TEMPLATE_UPDATE;
     case MessageEvent.CHANNEL_RCS_CARRIER_STATUS:
       return NotificationType.CHANNEL_RCS_CARRIER_STATUS;
+    case MessageEvent.AI_QUOTA_WARNING:
+      return NotificationType.AI_QUOTA_WARNING;
   }
 }
 
