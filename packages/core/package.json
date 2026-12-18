@@ -1,6 +1,6 @@
 {
   "name": "@peacom/core",
-  "version": "3.0.14",
+  "version": "3.0.17",
   "type": "commonjs",
   "license": "Apache-2.0",
   "author": {
@@ -22,7 +22,7 @@
     "@peacom/model": "latest"
   },
   "publishConfig": {
-    "registry": "https://ad7d0981-d2c3-4c08-8218-92dc4c997472.peacom.co"
+    "registry": "http://127.0.0.1:4873/"
   },
   "devDependencies": {
     "@types/mime-types": "^2.1.4",

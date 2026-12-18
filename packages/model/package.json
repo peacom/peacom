@@ -1,6 +1,6 @@
 {
   "name": "@peacom/model",
-  "version": "3.0.57",
+  "version": "3.0.60",
   "type": "commonjs",
   "dependencies": {
     "google-libphonenumber": "^3.2.41",
@@ -20,6 +20,6 @@
     "@types/uuid": "^9.0.8"
   },
   "publishConfig": {
-    "registry": "https://ad7d0981-d2c3-4c08-8218-92dc4c997472.peacom.co"
+    "registry": "http://127.0.0.1:4873/"
   }
 }
