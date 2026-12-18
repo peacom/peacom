@@ -38,6 +38,5 @@
   "workspaceLayout": {
     "appsDir": "packages",
     "libsDir": "packages"
-  },
-  "nxCloudAccessToken": "MzdlOGI4OTMtMzEyNy00N2RkLWFmM2ItMjRlNTBkOWI0MDk4fHJlYWQtd3JpdGU="
+  }
 }
